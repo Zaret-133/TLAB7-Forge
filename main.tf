@@ -1,6 +1,8 @@
 terraform {
+  required_version = ">= 1.0.0"
+
   backend "s3" {
-    bucket = "tlab7-state-vault-zb" 
+    bucket = "tlab7-state-vault-zb" # Ensure this matches your exact bucket name
     key    = "tlab7/terraform.tfstate"
     region = "us-east-1"
   }
